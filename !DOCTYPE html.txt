@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kaotic Collective | Music Collective</title>
+<meta name="description" content="Kaotic Collective — innovative music collective shaping the modern sound.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#000;
+  --white:#fff;
+  --red:#c40000;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter,sans-serif;
+}
+
+body {
+  background:var(--black);
+  color:var(--white);
+  scroll-behavior:smooth;
+}
+
+/* NAV */
+nav {
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#000;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  z-index:1000;
+}
+
+nav strong {
+  letter-spacing:0.2rem;
+  font-weight:900;
+}
+
+nav a {
+  color:var(--white);
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:600;
+  letter-spacing:0.1rem;
+}
+
+nav a:hover {
+  color:var(--red);
+}
+
+/* SECTIONS */
+section {
+  padding:100px 10%;
+  border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.hero {
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border:none;
+}
+
+.hero h1 {
+  font-size:clamp(3rem,8vw,5rem);
+  font-weight:900;
+  letter-spacing:0.3rem;
+}
+
+.hero span {
+  color:var(--red);
+}
+
+.hero p {
+  margin-top:15px;
+  letter-spacing:0.15rem;
+  opacity:0.8;
+  font-weight:500;
+}
+
+h2 {
+  font-size:2rem;
+  margin-bottom:30px;
+  letter-spacing:0.2rem;
+  font-weight:700;
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+.card {
+  border:1px solid rgba(255,255,255,0.12);
+  padding:30px;
+  font-weight:600;
+  text-transform:uppercase;
+  transition:0.25s;
+}
+
+.card small {
+  display:block;
+  margin-top:8px;
+  font-size:0.75rem;
+  letter-spacing:0.1rem;
+  opacity:0.6;
+}
+
+.card:hover {
+  background:var(--red);
+  color:var(--white);
+}
+
+/* CONTACT */
+.contact p, .contact a {
+  margin-bottom:10px;
+  display:block;
+  color:var(--white);
+  text-decoration:none;
+  opacity:0.85;
+}
+
+.contact a:hover {
+  color:var(--red);
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:50px;
+  font-size:0.8rem;
+  opacity:0.5;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <strong>KAOTIC</strong>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#members">MEMBERS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <h1>KAOTIC <span>COLLECTIVE</span></h1>
+    <p>Innovating music. Shaping sound.</p>
+  </div>
+</section>
+
+<section>
+  <h2>ABOUT</h2>
+  <p style="max-width:700px; line-height:1.8; opacity:0.85;">
+    Kaotic Collective is a music collective committed to pushing creative boundaries
+    and delivering innovative sound. We collaborate with talented artists and producers
+    to craft music that resonates globally. CallMeDraco helped shape the distinctive
+    sound that defines our work today.
+  </p>
+</section>
+
+<section id="members">
+  <h2>CORE TEAM</h2>
+  <div class="grid">
+    <div class="card">
+      CALLMEDRACO
+      <small>Producer</small>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>MEMBERS</h2>
+  <div class="grid">
+    <div class="card">P8P</div>
+    <div class="card">Juic3r</div>
+    <div class="card">King Masbee</div>
+    <div class="card">ZaynBtz</div>
+    <div class="card">Kaotiicwav <small>Artist</small></div>
+    <div class="card">Killinit</div>
+    <div class="card">Qua</div>
+    <div class="card">Zeeno</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>CONTACT</h2>
+
+  <p>Email: kaotiiccollective@gmail.com</p>
+  <a href="https://www.instagram.com/kaotickollective_/" target="_blank">
+    Instagram: @kaotickollective_
+  </a>
+
+  <br>
+
+  <p>CallMeDraco: +27 72 815 1818</p>
+  <p>Zeeno: +27 81 781 6794</p>
+  <p>Qua: +27 61 411 8629</p>
+  <p>Killinit: +27 71 250 7392</p>
+  <p>Kaotiicwav: +27 69 560 1716</p>
+  <p>P8P: +27 73 265 6034</p>
+  <p>Juic3r: +27 78 105 1196</p>
+  <p>ZaynBtz: +27 63 209 4914</p>
+  <p>King Masbee: +27 60 659 7266</p>
+</section>
+
+<footer>
+  © KAOTIC COLLECTIVE
+</footer>
+
+</body>
+</html>
